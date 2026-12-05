@@ -130,9 +130,9 @@ Other labs and educational resources are indexed in the
 the deep-dives behind each build are at
 [www.christiandussol.dev](https://www.christiandussol.dev).
 
-## License
+## Licenses
+Code (manifests, scripts, configuration) is licensed under the [Apache License 2.0](./LICENSE). Documentation is licensed under [CC BY-SA 4.0](./LICENSE-content).
 
-[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE),
 © 2026 Christian Dussol.
 
 *BLIS itself is a separate project, Apache 2.0 licensed. This repository
